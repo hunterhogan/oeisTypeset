@@ -1,3 +1,4 @@
+<!-- path-sync copy -n hunterhogan -->
 # oeisTypeset
 
 Typeset the formulas on OEIS sequence pages (`https://oeis.org/Annnnnn`) in Firefox.
@@ -121,14 +122,15 @@ Spaces that only line up an equation do not count. In `A076876(n)   = [T(n,3) - 
 
 The [OEIS](https://oeis.org/wiki/The_OEIS_End-User_License_Agreement) holds copyrights for one or more works in `corpus/` and "made available under the [Creative Commons Attribution Share-Alike 4.0 license (CC-BY-SA-4.0)](https://creativecommons.org/licenses/by-sa/4.0/)."
 
+<!-- === DO_NOT_EDIT: path-sync hunterhogan === -->
 ## My recovery
 
 [![2011 August: Homeless since](https://img.shields.io/badge/2011_August-Homeless_since-blue?style=flat)](https://HunterThinks.com/support)
+![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-blue.svg)
 
-[![CC-BY-NC-4.0](https://raw.githubusercontent.com/hunterhogan/oeisTypeset/refs/heads/main/.github/CC-BY-NC-4.0.png)](https://creativecommons.org/licenses/by-nc/4.0/)
-
-By law, authors retain their copyrights unless they grant exceptions. The [Attribution-NonCommercial 4.0 International Deed](https://github.com/hunterhogan/mapFolding#License-1-ov-file) outlines how you may use this work.
+By law, authors retain their copyrights unless they grant exceptions. The Creative Commons Attribution-NonCommercial 4.0 International Deed outlines how you may use this work.
 
 The restriction on commercial use (without a license) limits advantage-taking, unjust enrichment, and exploitation. You would be morally wrong if you were to enrich yourself by using this work while I am denied healthcare, housing, security of property, and the safety of my person.
 
 To obtain and retain the right to use this work, you incur the cost of attributing the work to me. Your nominal cost might accrue as a benefit that mitigates my suffering or saves my life.
+<!-- === OK_EDIT: path-sync hunterhogan === -->
