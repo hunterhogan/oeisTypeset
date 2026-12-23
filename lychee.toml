@@ -1,0 +1,2 @@
+# Saved OEIS pages, which the tests read. Their links belong to the OEIS.
+exclude_path = ['(^|[/\\])corpus[/\\][^/\\]+\.html$']
